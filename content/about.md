@@ -1,34 +1,69 @@
 ---
 title: "About"
 summary: "Who I am and what I do"
-ShowToc: false
-ShowReadingTime: false
-ShowBreadCrumbs: false
+hidemeta: true
+ShowReadingTime: true
+ShowBreadCrumbs: true
 ShowPostNavLinks: false
 comments: false
-hidemeta: true
 ---
 
-I'm John Rauser, a senior backend engineer based in Edmonton, Alberta.
+I'm John Rauser, a senior backend engineer in Edmonton, Alberta. I build
+backend services and infrastructure primarily in Go. Here I write about
+distributed systems, legacy modernization, and the tooling side of
+AI-assisted engineering.
 
-I've spent the last seven years building backend services and infrastructure,
-nearly five of them at Lightspeed, where I migrated legacy Node.js domains into
-Go and gRPC services, built marketplace integration APIs serving hundreds of
-thousands of merchants, and worked on the reliability and data-consistency
-problems that show up the moment systems talk to other systems. Before that, I
-built Go microservices for agricultural supply-chain logistics at TrustBIX.
+## The work
 
-My day-to-day lives around Go, PostgreSQL, gRPC, and the cloud-native tools
-around them — but the problems I actually enjoy are the architecture ones:
-modeling a domain honestly, keeping systems consistent under concurrency, and
-taking a legacy platform apart piece by piece without dropping it.
+I've spent over seven years in software engineering. My focus is backend
+services, distributed systems, and service architecture.
 
-I didn't start in software. I studied History and Philosophy at the University
-of Alberta, spent a decade doing arboriculture and retail, and came to code
-through a SAIT software development certification in 2019. That route is why
-this site exists: I like writing things down, and I've found the two fields
-agree on more than people expect.
+At Lightspeed I worked for nearly five years on the integrations team,
+stitching the company's acquisitions into one platform across NuORDER,
+R-Series, and X-Series (formerly Vend). I built and owned the pieces that
+hold them together: the Integration Bridge, which links Lightspeed's POS
+systems to NuORDER and carries hundreds of millions of dollars in wholesale
+orders a year; the Connections Service, which underpins NuORDER's open
+marketplace; and the connective work most users never see (single sign-on,
+automated POS export, custom merchant integrations).
 
-You can find my code on [GitHub](https://github.com/j-rauser) and my work
-history on [LinkedIn](https://www.linkedin.com/in/john-rauser/), or reach me at
-[jbrauser@protonmail.com](mailto:jbrauser@protonmail.com).
+The hardest of these was the merchant entity initiative, turning NuORDER from
+a brand-and-buyer system into one where merchants became first-class
+citizens. Legacy Node.js services carved out of a monolith, new Go ones
+taking their place, and over 400,000 buyers who were never allowed to stop
+transacting.
+
+Before Lightspeed I built Go microservices for agricultural supply-chain
+logistics at TrustBIX.
+
+## The route
+
+I studied History and Philosophy at the University of Alberta. The computers
+came first: as a teenager I was building custom PCs, and prior to university I
+worked in a computer store. Then came close to a decade earning a living in
+construction and arboriculture.
+
+I assumed I would hate a desk job. I was wrong. What I loved about physical
+work was the problem-solving, and software does problem-solving better. Sixty
+feet up in a tree you cannot experiment; a mistake there ends badly. In
+software you can try different approaches before lunch and keep the best one. AI
+widens that loop further. Ideas that once took a week to weigh can now be
+tried in a day.
+
+A software development certification at SAIT turned the hobby into the
+profession in 2019. History and philosophy still shape the work. Both fields
+train the skills engineering needs: model a domain honestly, argue from
+evidence, and write things down so others can check them.
+
+## What I enjoy
+
+- Service architecture: drawing clean boundaries and keeping data consistent under load.
+- Modernization: taking a legacy system apart piece by piece while it keeps running.
+- Code quality: building performant code that stays easy to read and maintain.
+- The daily toolkit: Go, PostgreSQL, gRPC, and Kubernetes on GCP, with a healthy amount of spec-writing for my LLMs.
+
+## Find me
+
+- [GitHub](https://github.com/j-rauser)
+- [LinkedIn](https://www.linkedin.com/in/john-rauser/)
+- [jbrauser@protonmail.com](mailto:jbrauser@protonmail.com)

@@ -15,7 +15,7 @@ enableRobotsTXT = true
 [params]
   env = "production"
   title = "John Rauser"
-  description = "Backend engineer — Go, distributed systems, and the occasional detour through history."
+  description = "Senior backend engineer working in Go and distributed systems. Based in Edmonton."
   keywords = ["John Rauser", "blog", "Go", "backend", "software engineering"]
   author = "John Rauser"
   DisableSpecialsPages = false
