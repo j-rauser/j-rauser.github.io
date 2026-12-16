@@ -1,0 +1,90 @@
+baseURL = "https://j-rauser.github.io/"
+locale = "en-US"
+defaultContentLanguage = "en"
+title = "John Rauser"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[minify]
+  disableXML = true
+  minifyOutput = true
+
+[params]
+  env = "production"
+  title = "John Rauser"
+  description = "Backend engineer — Go, distributed systems, and the occasional detour through history."
+  keywords = ["John Rauser", "blog", "Go", "backend", "software engineering"]
+  author = "John Rauser"
+  DisableSpecialsPages = false
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowShareButtons = false
+  ShowRssButtonInSectionTermList = true
+  UseHugoToc = true
+  disableSpecial1stPost = true
+  disableScrollToTop = false
+  comments = false
+  hidemeta = false
+  hideSummary = false
+  showtoc = false
+  tocopen = false
+  defaultTheme = "auto"
+
+  [params.assets]
+    disableHLJS = true
+
+  [params.label]
+    text = "John Rauser"
+
+  [params.homeInfoParams]
+    Title = "John Rauser"
+    Content = "Senior backend engineer. Go, distributed systems, and making legacy things not on fire. Based in Edmonton."
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/j-rauser"
+
+  [[params.socialIcons]]
+    name = "linkedin"
+    url = "https://www.linkedin.com/in/john-rauser/"
+
+[social]
+  twitter = ""
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "Posts"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "projects"
+    name = "Projects"
+    url = "/projects/"
+    weight = 20
+  [[menu.main]]
+    identifier = "about"
+    name = "About"
+    url = "/about/"
+    weight = 30
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[markup.highlight]
+  noClasses = false
+  anchorLineNos = false
+  codeFences = true
+  guessSyntax = false
+  lineNos = false
+  tabWidth = 4
+
+[markup.goldmark.renderer]
+  unsafe = true
